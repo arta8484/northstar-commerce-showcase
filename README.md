@@ -44,6 +44,7 @@ The application is built with a **FastAPI** backend and a **Next.js / React / Ty
 ## Project documentation
 
 - [Engineering case study](CASE-STUDY.md)
+- [Resume-ready summary](RESUME-SUMMARY.md)
 - [High-level architecture](ARCHITECTURE.md)
 - [Showcase content terms](LICENSE)
 
