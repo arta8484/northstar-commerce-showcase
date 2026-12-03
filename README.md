@@ -41,6 +41,12 @@ The application is built with a **FastAPI** backend and a **Next.js / React / Ty
 | Infrastructure | Docker Compose, Nginx |
 | Quality | GitHub Actions, backend tests, frontend unit tests, TypeScript checks, dependency auditing |
 
+## Project documentation
+
+- [Engineering case study](CASE-STUDY.md)
+- [High-level architecture](ARCHITECTURE.md)
+- [Showcase content terms](LICENSE)
+
 ## High-level architecture
 
 ```mermaid
